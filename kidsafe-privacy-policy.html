@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — KidSafe AI YouTube Filter</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background: #f8f8f8;
+  padding: 40px 20px;
+}
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 48px 56px;
+}
+.logo { font-size: 36px; margin-bottom: 8px; }
+h1 { font-size: 26px; font-weight: 700; color: #1a1a1a; margin-bottom: 4px; }
+.subtitle { color: #888; font-size: 13px; margin-bottom: 32px; }
+h2 { font-size: 17px; font-weight: 700; color: #1a1a1a; margin: 28px 0 10px; }
+p  { color: #444; margin-bottom: 10px; }
+ul { color: #444; padding-left: 20px; margin-bottom: 10px; }
+li { margin-bottom: 6px; }
+.highlight {
+  background: #fff8e1;
+  border-left: 3px solid #f57c00;
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  margin: 16px 0;
+  font-size: 14px;
+  color: #5d4037;
+}
+a { color: #e53935; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.divider { border: none; border-top: 1px solid #eee; margin: 28px 0; }
+.footer-note { font-size: 12px; color: #bbb; margin-top: 32px; }
+@media (max-width: 600px) {
+  .container { padding: 28px 20px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="logo">🛡️</div>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">KidSafe AI YouTube Filter · Last updated: June 2026</p>
+
+  <div class="highlight">
+    <strong>Summary:</strong> KidSafe AI does not collect, store, or transmit any personal data to us or any third party other than the Anthropic API (which processes video titles for content screening). All your settings, including your password and API key, are stored locally on your device only.
+  </div>
+
+  <h2>1. What data we collect</h2>
+  <p>KidSafe AI does <strong>not</strong> collect any personal information. We have no servers, no accounts, no analytics, and no telemetry.</p>
+
+  <h2>2. What data is stored locally</h2>
+  <p>The following is stored in your browser's local extension storage (<code>chrome.storage.local</code>) on your device only:</p>
+  <ul>
+    <li>A SHA-256 hash of your parent password (the plain-text password is never stored)</li>
+    <li>Your Anthropic API key (stored locally, never transmitted to us)</li>
+    <li>Your chosen age level setting</li>
+    <li>Filter on/off state and thumbnail screening preference</li>
+    <li>A local cache of AI content decisions (video titles and their allow/block result)</li>
+    <li>Aggregate counters: number of videos screened and blocked (no titles or personal data)</li>
+  </ul>
+  <p>This data never leaves your device except as described in Section 3.</p>
+
+  <h2>3. Anthropic API usage</h2>
+  <p>When the filter is active, KidSafe AI sends YouTube video titles and channel names to the <strong>Anthropic API</strong> (api.anthropic.com) for content classification. This is the only external data transmission the extension performs.</p>
+  <ul>
+    <li>Data sent: video title text and channel name only</li>
+    <li>Data NOT sent: your identity, browsing history, URL, watch history, or any personal information</li>
+    <li>The API call uses your own Anthropic API key — Anthropic's own <a href="https://www.anthropic.com/privacy" target="_blank">privacy policy</a> governs how they handle API request data</li>
+    <li>Thumbnail images (if you enable thumbnail screening) are converted to base64 locally and sent to Anthropic for analysis, then immediately discarded</li>
+  </ul>
+
+  <h2>4. Children's privacy</h2>
+  <p>KidSafe AI is a tool designed to protect children. The extension does not collect any information about children. No data about the child's viewing habits, watch history, or usage is collected or transmitted.</p>
+
+  <h2>5. Permissions used</h2>
+  <ul>
+    <li><strong>storage</strong> — To save your settings and AI decision cache locally on your device</li>
+    <li><strong>tabs</strong> — To detect when YouTube tabs are open and notify them of settings changes</li>
+    <li><strong>scripting</strong> — To inject the content filter script into YouTube pages</li>
+    <li><strong>Host permission: youtube.com</strong> — To read video card titles and hide inappropriate content</li>
+    <li><strong>Host permission: api.anthropic.com</strong> — To send video titles to Claude AI for content classification</li>
+  </ul>
+
+  <hr class="divider" />
+
+  <h2>6. Data retention and deletion</h2>
+  <p>All data is stored locally on your device and can be deleted at any time by:</p>
+  <ul>
+    <li>Using the "Clear AI cache" button in the extension settings</li>
+    <li>Uninstalling the extension (all local storage is deleted automatically by Chrome)</li>
+    <li>Clearing your browser's extension data via Chrome settings</li>
+  </ul>
+
+  <h2>7. Third-party services</h2>
+  <p>The only third-party service used is the <strong>Anthropic API</strong> for AI content classification. We have no relationship with YouTube or Google.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If we make material changes to this privacy policy, we will update the "last updated" date above. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>9. Contact</h2>
+  <p>For privacy questions or concerns, please open an issue on our GitHub repository or contact us via the Chrome Web Store developer contact.</p>
+
+  <p class="footer-note">KidSafe AI is an independent extension and is not affiliated with, endorsed by, or sponsored by YouTube, Google, or Anthropic.</p>
+</div>
+</body>
+</html>
